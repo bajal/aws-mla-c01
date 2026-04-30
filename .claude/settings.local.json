@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create *)",
+      "Bash(mv aws-mla-c01/* .)",
+      "Bash(mv aws-mla-c01/.* .)",
+      "Bash(rmdir aws-mla-c01 *)",
+      "Bash(npm install *)",
+      "Skill(update-config)",
+      "Read(//System/Library/Sounds/**)",
+      "Bash(afplay /System/Library/Sounds/Glass.aiff)",
+      "Bash(echo \"exit: $?\")",
+      "Bash(osascript -e 'display notification \"Claude is done\" with title \"Claude Code\"')",
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:5173)"
+    ]
+  }
+}
