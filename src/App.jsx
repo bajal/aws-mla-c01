@@ -9,7 +9,7 @@ export default function App() {
   const [dark, setDark] = useState(true);
 
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/aws-mla-c01">
       <div className={`app ${dark ? "dark" : "light"}`}>
         <nav className="navbar">
           <div className="nav-brand">
